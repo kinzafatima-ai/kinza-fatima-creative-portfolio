@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.idea/
+.vscode/
+
+# Tooling (nothing here needs installing, but just in case)
+node_modules/
+*.log
+
+# Local Vercel / env files
+.vercel/
+.env
+.env.*
+
+# Screenshots and scratch files
+screenshots/
+*.tmp
